@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopbee🐝</title>
+</head>
+<style>
+    * {
+            box-sizing: border-box;
+        }
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: rgb(90, 233, 176);
+            color: rgb(104, 27, 188);
+        }
+        header {
+            background-color: #33a184;
+            color: bisque;
+            padding: 20px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        nav {
+            color: antiquewhite;
+            text-decoration: dashed;
+            margin: 20px;
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            gap: 10px;
+        }
+         button {
+            padding: 12px 18px;
+            border: none;
+            border-radius: 8px;
+            background: #25ebd1;
+            color: white;
+            cursor: pointer;
+        }
+        input {
+            width: 300px;
+            height: 40px;
+            padding: 10px;
+            font-size: 16px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+        }
+        a {
+            display: block;
+            text-align: center;
+        }
+
+</style>
+<body>
+    <header>
+    <h1>Shopbee🐝</h1>
+    <!-- nav tạo khu vực chứa các liên kết điều hướng trên website. -->
+     <nav>
+        <a href="#home">Trang chủ</a>
+        <a href="#sanpham">Sản phẩm</a>
+        <a href="#gio">Giỏ hàng</a>
+        <a href="#cskh">CSKS</a>
+     </nav>
+    </header>
+    <section id="home">
+        <h1 style="text-align: center;"> Shopbee🐝 Welcome</h1>
+        <P style="text-align: center;">Mua hàng online ,giao hàng tận nơi</P>
+        <a href="#sanpham" >Mua sắm liền!</a>
+    </section>
+    <div style="text-align: center;">
+        <input type="text" 
+            placeholder="Tìm kiếm sản phẩm"
+            >
+    </div>
+    <section id="sanpham">
+        <h1 style="text-align: left ; margin-left: 20px;">Nổi bậc</h1>
+        <div id="hanghoa">
+            <img src="tin10.webp" alt="">
+            <h3>sách tin 10</h3>
+            <button>them vao giỏ</button>
+        </div>
+        <div id="sanpham">
+            <img src="tin11.png" alt="">
+            <h3>sach tin 11</h3>
+            <button>them vao giỏ</button>
+        </div>
+        <div id="hanghoa">
+            <img src="tin112.jpg" alt="">
+            <h3>sach tin 12</h3>
+            <button>them vao giỏ</button>
+        </div>
+    </section>
+    <section id="gio">
+        <div>
+            <h2>Giỏ hàng</h2>
+            <h3>tổng thiệt hại</h3>
+        </div>
+    </section>
+    <section id="cskh">
+        <h2>Giải Đáp thắc mắc</h2>
+        <input type="text" placeholder="nhập vấn đề">
+        <button>Gửi</button>
+    </section>
+</body>
+</html>
