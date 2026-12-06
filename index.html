@@ -74,13 +74,27 @@
             
         }
          /* phan setion san pham  */
+         .title-sp {
+                background: #895B8F;
+                color: #FFF8ED;
+                padding: 12px 35px 12px 20px;
+                width: fit-content;
+                font-size: 22px;
+                clip-path: polygon(
+                    0 0,
+                    85% 0,
+                    100% 50%,
+                    85% 100%,
+                    0 100%
+                );
+         }
         .baosanpham {
              padding: 30px 7%;
 
         }
         .baosanpham h1 {
             margin-bottom: 25px;
-            color: rgb(104, 27, 188);
+            color: #FFF8ED;
         }
         .products{
             display: grid;
@@ -113,7 +127,107 @@
             font-size: 18px;
             margin: 12px 0;
         }
+        .giohang {
+            width: 45%;
+            min-height: 350px;
+            margin: 30px auto;
+            padding: 20px;
+            border: 4px double #895B8F;
+            border-radius: 12px;
 
+        }
+        .giohang .tong {
+            font-size: 28px;
+            font-weight: 900;
+            color: #4F128F;
+            background: #EAE3D5;
+            padding: 12px 20px;
+            /* border-left: 6px solid #895B8F; */
+            border-radius: 8px;
+        }
+        .giohang h4 {
+            margin-left: 25px; /* Thụt vào 1 ô */
+            font-size: 16px;
+                }
+        .cskh {
+            width: 45%;
+            min-height: 350px;
+            margin: 30px auto;
+            padding: 20px;
+            background: #FFFDF9;
+            border: 2px solid #895B8F;
+            border-radius: 14px;
+        }
+
+        .cskh h2 {
+            color: #4F128F;
+        }
+
+        .cskh p {
+            color: #895B8F;
+        }
+
+        .cskh form {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            max-width: 600px;
+        }
+
+        .cskh label {
+            font-weight: bold;
+            color: #4F128F;
+        }
+
+        .cskh input,
+        .cskh select,
+        .cskh textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #C9B5D0;
+            border-radius: 8px;
+            font-size: 15px;
+            font-family: Arial;
+        }
+
+        .cskh textarea {
+            resize: vertical;
+        }
+
+        .cskh button {
+            width: fit-content;
+            margin-top: 10px;
+        }
+        .goiy {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            margin-bottom: 5px;
+        }
+
+        .goiy p {
+            font-weight: bold;
+            margin: 0;
+        }
+
+        .goiy span {
+            width: fit-content;
+            padding: 7px 12px;
+            background: #EAE3D5;
+            color: #895B8F;
+            border-radius: 15px;
+            font-size: 13px;
+        }
+        .cskh form button {
+            width: fit-content;
+        }
+
+        .cskh form {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            max-width: 100%;
+        }
         
         .bottom-bar {
             position: fixed;
@@ -156,41 +270,122 @@
             >
     </div>
     <section id="sanpham" class="baosanpham">
-        <h1 style="text-align: left ; margin-left: 20px;"> Sản phẩm nổi bật</h1>
+        <h1 style="text-align: left ; margin-left: 20px;" class="title-sp"> Sản phẩm nổi bật</h1>
         <div class="products">
-            <div id="hanghoa" class="hanghoa">
+            <div  class="hanghoa">
                 <img src="tin10.webp" alt="">
-                <h3>sách tin 10</h3>
-                <button>them vao giỏ</button>
+                <h3>Sách tin 10</h3>
+                <button>Thêm vào giỏ</button>
             </div>
-            <div id="sanpham" class="hanghoa">
+            <div  class="hanghoa">
                 <img src="tin11.png" alt="">
-                <h3>sach tin 11</h3>
-                <button>them vao giỏ</button>
+                <h3>Sách tin 11</h3>
+                <button>Thêm vào giỏ</button>
             </div>
-            <div id="hanghoa" class="hanghoa">
+            <div  class="hanghoa">
                 <img src="tin112.jpg" alt="">
-                <h3>sach tin 12</h3>
-                <button>them vao giỏ</button>
+                <h3>Sách tin 12</h3>
+                <button>Thêm vào giỏ</button>
             </div>
-             <div id="hanghoa" class="hanghoa">
+             <div  class="hanghoa">
                 <img src="tin12.jpg" alt="">
                 <h3>sach tin 12</h3>
-                <button>them vao giỏ</button>
+                <button>Thêm vào giỏ</button>
             </div>
+            <div  class="hanghoa">
+                <img src="lí.jpg" alt="">
+                <h3>sách lý 12</h3>
+                <button>Thêm vào giỏ</button>
+            </div>
+            <div  class="hanghoa">
+                <img src="toán.jpg" alt="">
+                <h3>sách Toán 12</h3>
+                <button>Thêm vào giỏ</button>
+            </div>
+            <div  class="hanghoa">
+                <img src="t.a" alt="">
+                <h3>sách tiếng anh 12</h3>
+                <button>Thêm vào giỏ</button>
+            </div>
+            <div  class="hanghoa">
+                <img src="văn.webp" alt="">
+                <h3>sách văn 12</h3>
+                <button>Thêm vào giỏ</button>
+            </div>
+            <div  class="hanghoa">
+                <img src="hóa.jpg" alt="">
+                <h3>sách hóa 12</h3>
+                <button>Thêm vào giỏ</button>
+            </div>
+            <div  class="hanghoa">
+                <img src="sinh.webp" alt="">
+                <h3>sách sinh 12</h3>
+                <button>Thêm vào giỏ</button>
+            </div>
+            <div  class="hanghoa">
+                <img src="suwr.jpg" alt="">
+                <h3>sách sử 12</h3>
+                <button>Thêm vào giỏ</button>
+            </div>
+
+            <div  class="hanghoa">
+                <img src="hương giang.webp" alt="">
+                <h3>Đầm Hương Giang</h3>
+                <button>Thêm vào giỏ</button>
+            </div>
+
         </div>
     </section>
-    <section id="gio">
-        <div>
-            <h2>Giỏ hàng</h2>
-            <h3>tổng thiệt hại</h3>
-        </div>
+    <section id="gio" class="giohang">
+            <div>
+                <h2>Giỏ hàng 🛒</h2>
+                <h4>Tổng sản phẩn:</h4>
+                <h4>tổng giá trị:</h4>
+                <h4>Phí giao hàng:</h4>
+                <h3 class="tong">👉Tổng:</h3>
+
+            </div>
     </section>
-    <section id="cskh">
-        <h2>Giải Đáp thắc mắc</h2>
-        <input type="text" placeholder="nhập vấn đề">
-        <button>Gửi</button>
-    </section>
+        <section id="cskh" class="cskh">
+        <h2>📩 Giải đáp thắc mắc</h2>
+        <p>Shopbee🐝 luôn sẵn sàng hỗ trợ bạn!</p>
+
+        <form>
+            <label for="hoten">Họ và tên:</label>
+            <input type="text" id="hoten"
+                placeholder="Nhập họ và tên..." 
+                required>
+        
+            <label for="sdt">Số điện thoại:</label>
+            <input type="tel" id="sdt"
+                placeholder="Nhập số điện thoại..." required>
+       
+            <label for="vande">Câu hỏi của bạn:</label>
+
+            
+
+            <input type="text" id="vande"
+                list="goiy-cauhoi"
+                placeholder="Nhập câu hỏi của bạn..."
+                required>
+
+            <datalist id="goiy-cauhoi">
+                <option value="Khi nào đơn hàng được giao?">
+                <option value="Shop có hỗ trợ đổi trả không?">
+                <option value="Có những phương thức thanh toán nào?">
+                <option value="Phí giao hàng là bao nhiêu?">
+                <option value="Làm sao để kiểm tra đơn hàng?">
+            </datalist>
+             <label for="mota">Mô tả vấn đề:</label>
+
+            <textarea id="mota" rows="5"
+                placeholder="Hãy mô tả chi tiết vấn đề bạn đang gặp phải..."
+                required>
+            </textarea>           
+            <button type="submit">Gửi câu hỏi 📩</button>
+            <button type="reset">🗑️ Xóa toàn bộ</button>
+        </form>
+        </section>
     <div class="bottom-bar">
     <span>© 2026 Shopbee 🐝</span>
     <span> by LNT coder </span>
